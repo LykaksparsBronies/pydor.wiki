@@ -1,0 +1,1 @@
+Copyright wiki github 1994
